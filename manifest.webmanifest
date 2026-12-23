@@ -1,0 +1,18 @@
+{
+  "name": "消防真实演练 · 2026中级实操带教",
+  "short_name": "消防真实演练",
+  "description": "2026国家职业标准中级消防设施操作员实景真机手把手演练",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F4EE",
+  "theme_color": "#F7F4EE",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="porcelainBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCF9F2" />
+      <stop offset="100%" stop-color="#EFE7D8" />
+    </linearGradient>
+    <linearGradient id="vermilionSeal" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#D44631" />
+      <stop offset="100%" stop-color="#A62A19" />
+    </linearGradient>
+  </defs>
+  <!-- 青瓷温润圆角底板 -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#porcelainBg)" stroke="#D9CEBC" stroke-width="14" />
+  <!-- 内嵌细朱砂方印框（东方印章质感） -->
+  <rect x="58" y="58" width="396" height="396" rx="76" fill="none" stroke="#C83E2B" stroke-opacity="0.22" stroke-width="6" />
+  <!-- 朱砂平安盾徽本体（零火焰，守安稳重） -->
+  <path
+    d="M256 96 L380 144 V254 C380 338 327 398 256 426 C185 398 132 338 132 254 V144 L256 96 Z"
+    fill="url(#vermilionSeal)"
+  />
+  <!-- 盾内青瓷双线内框 -->
+  <path
+    d="M256 122 L356 161 V252 C356 320 313 371 256 396 C199 371 156 320 156 252 V161 L256 122 Z"
+    fill="none"
+    stroke="#FCF9F2"
+    stroke-opacity="0.45"
+    stroke-width="6"
+  />
+  <!-- 平安对勾（护安通关） -->
+  <path
+    d="M204 258 L242 296 L316 214"
+    fill="none"
+    stroke="#FCF9F2"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
